@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    Hello, World!
+    <section class="content-section" id="home">
+      <header class="section-header">
+        <h2 class="section-title">Home</h2>
+      </header>
+      <div class="section-body"></div>
+    </section>
+    <section class="content-section hidden" id="converter">
+      <header class="section-header">
+        <h2 class="section-title">Length Unit Conversion</h2>
+      </header>
+      <div class="section-body">
+        <form class="converter-form">
+          <input class="converter-input" type="number" value="1000" />
+          <select class="converter-from"></select>
+          <select class="converter-to"></select>
+          <div class="converter-result"></div>
+        </form>
+      </div>
+    </section>
+    <ul>
+      <li class="sidebar-menu-item tab-item" data-tab="converter">
+        <span class="ri-scales-3-line"></span>
+        Unit Converter
+      </li>
+    </ul>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
